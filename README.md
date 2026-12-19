@@ -14,4 +14,12 @@ Group Order Split helps friends who shop together on an online store to create o
 
 ## How to add a change
 
+1. Create a branch from an issue and give it your name, for example tests-sara.
+
+2. Commit your change with a clear message, push it, and open a pull request using the template.
+
+3. Ask a reviewer to check it. Merge only after the reviewer approves. Never merge your own pull request without approval.
+
 ## Team
+
+- Faisal Alharf 
